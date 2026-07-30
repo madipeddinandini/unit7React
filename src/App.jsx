@@ -1,7 +1,7 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
-import Navbar from './components/NavBar.jsx';
+import Navbar from './components/Navbar.jsx';
 import RequireAuth from './components/RequireAuth';
 import Home from './Pages/Home';
 import Login from './Pages/Login';
